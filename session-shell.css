@@ -51,3 +51,9 @@ body.reduce-motion .pause-menu.open{animation:none}
 body.reduce-motion .pause-action,body.reduce-motion .pause-toggle::after,body.reduce-motion .save-status{transition:none}
 @keyframes pause-in{from{opacity:0}to{opacity:1}}
 @media(max-width:620px){.pause-menu{padding:12px}.pause-card{max-height:calc(100vh - 24px);padding:19px;border-radius:20px}.pause-card h2{font-size:23px}.save-status{right:12px;bottom:12px}}
+
+.run-ending-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}
+.run-ending-stat{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid rgba(255,255,255,.16);border-radius:10px;background:rgba(0,0,0,.14);font-size:.87rem}
+.run-ending-stat strong{font-variant-numeric:tabular-nums;font-size:1.04rem}
+#run-ending-best{margin:8px 0 16px;font-weight:700;color:#e8c577}
+@media(max-width:500px){.run-ending-stats{grid-template-columns:1fr}}
